@@ -1,0 +1,5 @@
+model/*
+results/0*.png
+results/test-*.png
+*.npy
+preprocessing.ipynb
