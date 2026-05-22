@@ -1,14 +1,14 @@
 # Variational Autoencoder for Face Generation
-This is a project I've done at my lab as a ML independent research project in 2024.
-The face dataset was downloaded from [Kaggle](https://www.kaggle.com/datasets/vasukipatel/face-recognition-dataset) and was augmented by adding noise, blur, and flip.
+This project was a part of my independent machine learning research at my lab in 2024. The face dataset was obtained from [Kaggle](https://www.kaggle.com/datasets/vasukipatel/face-recognition-dataset) and augmented using techniques such as noise addition, blurring, and image flipping.
+The total number data after augmentation is 20496 and the training ratio is 0.9.
 
 # Training Loss
 ![training loss](./results/training-loss.png)
 
 # Face Generation
 **Image Reconstruction during Training** \
-![training](./results/training-result-animation.gif)
+![training](./results/training-result-animation.gif) \
 **Face Transition** \
-![transition](./results/transition-2.png)
+![transition](./results/transition-2.png) \
 **Face Transition** \
 ![transition](./results/transition-4.png)
